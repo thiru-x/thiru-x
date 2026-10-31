@@ -14,9 +14,9 @@
 - 👨‍🎓 I'm pursuing **Computer Science and Engineering** at **KIT, Coimbatore**
 - 🌱 Currently learning **AWS | PySpark | C# | Spring Boot | Node.js**
 - 🛠️ Building projects like:
-  - 🎓 **Student Grade & CGPA Calculator** for KIT (Reg 2021 & 2024)
-  - 🤖 **Voice-Controlled Vehicle** for project expos & hackathons
-  - 🧠 **AI On-Screen Avatar** (animated assistant)
+  - 🎓 **Intelligent-Face-Tracker-with-AutoRegistration-and-Visitor-Counting
+  - 🤖 ** Automated AI Feedback Generator Agent
+  - 🧠 
 - 🗺️ Dreaming of visiting **Paris** someday 🌍
 
 ---
