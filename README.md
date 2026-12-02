@@ -16,7 +16,7 @@
 - 🛠️ Building projects like:
   - 🎓 **Intelligent-Face-Tracker-with-AutoRegistration-and-Visitor-Counting
   - 🤖 ** Automated AI Feedback Generator Agent
-  - 🧠 
+  - 🧠 ** Voice Controlled Car
 - 🗺️ Dreaming of visiting **Paris** someday 🌍
 
 ---
